@@ -22,7 +22,7 @@ films/<name>/           one film: everything about one app is here
 
 ## Needs
 
-Node 20+, Python 3 with NumPy and FFmpeg (for `beats.py`), `npm install` and `npx playwright install chromium` here once, and the hyperframes CLI. With the Claude Code plugin (`claude plugin install hyperframes@hyperframes`):
+Node 20+, Python 3 and FFmpeg (for `beats.py`), `npm install` and `npx playwright install chromium` here once, and the hyperframes CLI. With the Claude Code plugin (`claude plugin install hyperframes@hyperframes`):
 
 ```sh
 HF=$HOME/.claude/plugins/cache/hyperframes/hyperframes/0.10.9/skills/hyperframes/scripts/plugin-cli.mjs
