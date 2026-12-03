@@ -1,0 +1,368 @@
+[
+ {
+  "scene": "s01",
+  "style": "big",
+  "from": 2,
+  "to": 5.9,
+  "chunks": [
+   [
+    2,
+    "Your clients scroll"
+   ],
+   [
+    4,
+    "every day."
+   ]
+  ]
+ },
+ {
+  "scene": "s01",
+  "style": "big",
+  "from": 6,
+  "to": 10.9,
+  "chunks": [
+   [
+    6,
+    "Are you in"
+   ],
+   [
+    8,
+    "their feed?"
+   ]
+  ]
+ },
+ {
+  "scene": "s02",
+  "style": "big",
+  "from": 0.2,
+  "to": 5.4,
+  "chunks": [
+   [
+    0.2,
+    "Meet"
+   ],
+   [
+    1,
+    "Poster Agent."
+   ]
+  ]
+ },
+ {
+  "scene": "s02",
+  "from": 6,
+  "to": 11.9,
+  "chunks": [
+   [
+    6,
+    "From today's news"
+   ],
+   [
+    8,
+    "to your next post."
+   ]
+  ]
+ },
+ {
+  "scene": "s03",
+  "from": 0.3,
+  "to": 3.85,
+  "chunks": [
+   [
+    0.3,
+    "Schedule a task."
+   ]
+  ]
+ },
+ {
+  "scene": "s03",
+  "from": 4,
+  "to": 7.8,
+  "chunks": [
+   [
+    4,
+    "Fresh stories are waiting"
+   ],
+   [
+    6,
+    "every morning."
+   ]
+  ]
+ },
+ {
+  "scene": "s04",
+  "from": 0.3,
+  "to": 5.5,
+  "chunks": [
+   [
+    0.3,
+    "The stories your clients care about,"
+   ],
+   [
+    2,
+    "already *sorted.*"
+   ]
+  ]
+ },
+ {
+  "scene": "s04",
+  "from": 5.7,
+  "to": 14.9,
+  "chunks": [
+   [
+    5.7,
+    "Keep the ones you like."
+   ]
+  ]
+ },
+ {
+  "scene": "s05",
+  "from": 0.3,
+  "to": 7.8,
+  "chunks": [
+   [
+    0.3,
+    "Ready for"
+   ],
+   [
+    2,
+    {
+     "icon": "xiaohongshu"
+    }
+   ],
+   [
+    4,
+    {
+     "icon": "wechat"
+    }
+   ],
+   [
+    6,
+    {
+     "icon": "whatsapp"
+    }
+   ]
+  ]
+ },
+ {
+  "scene": "s05",
+  "from": 8,
+  "to": 18.9,
+  "chunks": [
+   [
+    8,
+    "Your post,"
+   ],
+   [
+    11,
+    "written for you."
+   ]
+  ]
+ },
+ {
+  "scene": "s06",
+  "from": 0.3,
+  "to": 3.85,
+  "chunks": [
+   [
+    0.3,
+    "Not quite your voice?"
+   ]
+  ]
+ },
+ {
+  "scene": "s06",
+  "from": 4,
+  "to": 12.9,
+  "chunks": [
+   [
+    4,
+    "Tap a line."
+   ]
+  ],
+  "flip": [
+   [
+    5,
+    "Shorter."
+   ],
+   [
+    7,
+    "Longer."
+   ],
+   [
+    9,
+    "Warmer."
+   ],
+   [
+    11,
+    "More formal."
+   ]
+  ],
+  "phone": {
+   "to": 13.4,
+   "flip": [
+    [
+     6,
+     "Shorter."
+    ],
+    [
+     8,
+     "Longer."
+    ],
+    [
+     10,
+     "Warmer."
+    ],
+    [
+     12,
+     "More formal."
+    ]
+   ]
+  }
+ },
+ {
+  "scene": "s06",
+  "from": 13,
+  "to": 19.8,
+  "chunks": [
+   [
+    13.2,
+    "Or tell it"
+   ],
+   [
+    14.2,
+    "in your own words."
+   ]
+  ],
+  "phone": {
+   "from": 13.5,
+   "chunks": [
+    [
+     13.6,
+     "Or tell it"
+    ],
+    [
+     14.4,
+     "in your own words."
+    ]
+   ]
+  }
+ },
+ {
+  "scene": "s07",
+  "from": 0.3,
+  "to": 5.5,
+  "chunks": [
+   [
+    0.3,
+    "Nothing goes out"
+   ],
+   [
+    3,
+    "until you say so."
+   ]
+  ]
+ },
+ {
+  "scene": "s08",
+  "from": 0.2,
+  "to": 3.85,
+  "chunks": [
+   [
+    0.2,
+    "One tap."
+   ],
+   [
+    3,
+    "Three posters."
+   ]
+  ]
+ },
+ {
+  "scene": "s08",
+  "style": "icons",
+  "from": 3.9,
+  "to": 11.8,
+  "chunks": [
+   [
+    4,
+    {
+     "icon": "xiaohongshu"
+    }
+   ],
+   [
+    5,
+    {
+     "icon": "wechat"
+    }
+   ],
+   [
+    6,
+    {
+     "icon": "whatsapp"
+    }
+   ]
+  ]
+ },
+ {
+  "scene": "s08",
+  "from": 12,
+  "to": 20.9,
+  "chunks": [
+   [
+    12,
+    "In Chinese"
+   ],
+   [
+    13,
+    "or English."
+   ]
+  ]
+ },
+ {
+  "scene": "s09",
+  "from": 0.2,
+  "to": 5.9,
+  "chunks": [
+   [
+    0.2,
+    "Made for your industry:"
+   ],
+   [
+    2,
+    "more is on the way."
+   ]
+  ]
+ },
+ {
+  "scene": "s10",
+  "from": 0.2,
+  "to": 13.9,
+  "chunks": [
+   [
+    0.2,
+    "Made to fit"
+   ],
+   [
+    1,
+    "your work."
+   ]
+  ]
+ },
+ {
+  "scene": "s11",
+  "style": "end",
+  "hold": true,
+  "from": 4,
+  "to": 11,
+  "chunks": [
+   [
+    4,
+    "Your daily post,"
+   ],
+   [
+    5,
+    "done before coffee."
+   ]
+  ]
+ }
+]

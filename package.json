@@ -1,0 +1,7 @@
+{
+  "name": "video-pipeline",
+  "private": true,
+  "type": "module",
+  "description": "Product videos from an app's real screens, cut to the beat (hyperframes)",
+  "dependencies": { "playwright": "^1.65.1" }
+}

@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+# made by the engine, or large: screens, generated projects, renders
+films/*/raw/
+films/*/out/
+films/*/renders/
+# music is not shared here (its licence forbids passing the file on alone): see the film's README
+*.mp3
+*.mp4
+*.mov
+*.wav
